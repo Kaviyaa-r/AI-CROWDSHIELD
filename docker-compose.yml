@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  # Frontend Dashboard (Streamlit)
+  dashboard:
+    build: .
+    container_name: crowdshield-dashboard
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://api:8000
+      - CROWD_SHIELD_DB=/app/data/crowd_shield_logs.db
+    volumes:
+      - ./crowd_shield_logs.db:/app/crowd_shield_logs.db
+      - ./uploaded_videos:/app/uploaded_videos
+    depends_on:
+      - api
+    restart: always
+
+  # Backend API (FastAPI) - For extended capabilities
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: crowdshield-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./crowd_shield_logs.db:/app/crowd_shield_logs.db
+    restart: always

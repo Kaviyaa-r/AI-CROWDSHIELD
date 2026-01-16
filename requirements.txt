@@ -1,0 +1,13 @@
+streamlit
+opencv-python-headless
+pandas
+numpy
+altair
+Pillow
+authlib
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+scipy
+ultralytics

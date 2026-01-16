@@ -1,0 +1,65 @@
+2026-01-07 20:05:18,432 INFO crowd_shield: Monitoring active set to True by user
+2026-01-07 20:06:30,504 INFO crowd_shield: Monitoring active set to False by user
+2026-01-07 20:06:38,307 INFO crowd_shield: Monitoring active set to True by user
+2026-01-07 20:06:48,226 INFO crowd_shield: Monitoring active set to False by user
+2026-01-07 21:19:24,316 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:19:38,704 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:19:58,881 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:20:14,937 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:21:31,906 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:22:10,435 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:22:56,901 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:23:37,500 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:24:19,002 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:24:48,880 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:27:21,805 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:27:54,386 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:28:31,326 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:28:52,489 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:30:52,657 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:31:12,675 INFO crowd_shield: CrowdShield API shutting down
+2026-01-07 21:31:58,642 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:38:52,313 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:49:41,947 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 21:54:18,924 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 22:00:21,791 INFO crowd_shield: CrowdShield API starting up
+2026-01-07 22:11:45,439 INFO crowd_shield: CrowdShield API starting up
+2026-01-08 08:59:50,038 INFO crowd_shield: CrowdShield API starting up
+2026-01-08 09:00:57,918 INFO crowd_shield: CrowdShield API starting up
+2026-01-08 09:00:57,935 INFO crowd_shield: CrowdShield API shutting down
+2026-01-08 20:08:35,478 INFO crowd_shield: Generating audio bytes for: warning
+2026-01-08 20:08:35,483 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:08:35,490 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-08 20:08:35,493 INFO crowd_shield: Generating audio bytes for: critical
+2026-01-08 20:08:35,506 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:08:35,508 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-08 20:08:35,512 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:08:35,524 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:08:35,524 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-08 20:08:35,534 INFO crowd_shield: Alert files pre-generated in /alerts directory.
+2026-01-08 20:09:22,844 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:09:22,899 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:09:22,907 INFO crowd_shield: Audio generation successful: 882044 bytes
+2026-01-08 20:09:40,327 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:09:40,380 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:09:40,384 INFO crowd_shield: Audio generation successful: 882044 bytes
+2026-01-08 20:09:43,596 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:09:43,643 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:09:43,643 INFO crowd_shield: Audio generation successful: 882044 bytes
+2026-01-08 20:09:43,875 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:09:43,920 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:09:43,925 INFO crowd_shield: Audio generation successful: 882044 bytes
+2026-01-08 20:23:02,650 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-08 20:23:02,701 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-08 20:23:02,714 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-09 08:38:18,412 INFO crowd_shield: Generating audio bytes for: siren
+2026-01-09 08:38:18,493 WARNING crowd_shield: SciPy WAV write failed, using fallback: No module named 'scipy'
+2026-01-09 08:38:18,500 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-09 13:50:05,967 INFO crowd_shield: Generating audio bytes for: warning
+2026-01-09 13:50:08,453 INFO crowd_shield: Generating audio bytes for: warning
+2026-01-09 13:50:09,547 INFO crowd_shield: Generating audio bytes for: warning
+2026-01-09 13:50:12,580 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-09 13:50:12,581 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-09 13:50:12,584 INFO crowd_shield: Audio generation successful: 441044 bytes
+2026-01-09 13:50:24,580 INFO crowd_shield: Generating audio bytes for: warning
+2026-01-09 13:50:24,662 INFO crowd_shield: Audio generation successful: 441044 bytes
