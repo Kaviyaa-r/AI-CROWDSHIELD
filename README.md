@@ -35,7 +35,8 @@ The easiest way to run the full system (App + API + Database) is using Docker.
 3.  Access the application:
     -   **Dashboard**: [http://localhost:8501](http://localhost:8501)
     -   **API Docs**: [http://localhost:8000/docs](http://localhost:8000/docs)
-
+4. View the deployed application:
+    -   https://ai-crowdshield.onrender.com/
 ---
 
 ## 💻 Manual Setup (No Docker)
@@ -67,4 +68,4 @@ If you prefer running it directly with Python:
 -   `docker-compose.yml`: Container orchestration config.
 
 ## 👥 Authors
-*   **Kaviya** - Lead Developer
+*   **Kaviyaa R** - Lead Developer
